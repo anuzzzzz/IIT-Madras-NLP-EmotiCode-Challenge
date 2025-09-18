@@ -1,0 +1,30 @@
+# EmotiCode Multi-Script Emotion Classification Requirements
+
+# Core ML Libraries
+torch>=2.0.0
+transformers>=4.30.0
+huggingface-hub>=0.15.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Optimization & Fine-tuning (for future improvements)
+peft>=0.4.0
+accelerate>=0.20.0
+bitsandbytes>=0.39.0
+
+# Utilities
+tqdm>=4.65.0
+datasets>=2.12.0
+
+# GPU Monitoring
+nvidia-ml-py3>=7.352.0
+
+# Development
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# Note: Install with CUDA support
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
