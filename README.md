@@ -1,15 +1,24 @@
 EmotiCode: Multi-Script Emotion Classification
+
 Competition Overview
+
 Competition: EmotiCode - Multi-Script Emotion Classification in Low-Resource Languages
+
 Participant ID: 21F2000400
+
 Final Rank: 28/48 (Top 58%)
+
 Final Score: 0.23392 (Macro F1-Score)
+
 Model Used: Google Gemma-3-1B-IT (Mandatory)
+
 Problem Statement
 This competition focused on emotion classification across three low-resource languages:
 
 Santali (Ol Chiki script)
+
 Kashmiri (Arabic script)
+
 Manipuri (Meitei Mayek script)
 
 Target Emotions: fear, happy, surprise, sad, anger, disgust
@@ -141,7 +150,5 @@ Mix of prompting and basic fine-tuning
 Various fallback strategies
 Script-aware preprocessing
 
-Contact
-Participant: 21F2000400
-Institution: IIT MADRAS
-Competition Period: July 4-7, 2025# IIT-Madras-NLP-EmotiCode-Challenge
+
+Competition Period: July 4-7, 2025
